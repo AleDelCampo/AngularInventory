@@ -1,0 +1,124 @@
+.container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+  margin-bottom: 0.5rem;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #3490dc;
+  box-shadow: 0 0 0 2px rgba(52,144,220,0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+form input[type="number"] {
+  width: 100px;
+}
+
+form button {
+  background-color: #3490dc;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #2779bd;
+  transition: background-color 0.2s;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  border-bottom: 1px solid #eee;
+}
+
+li button {
+  margin-left: 0.5rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+li button:hover {
+  opacity: 0.8;
+}
+
+li button:last-child {
+  background-color: #e3342f;
+  color: white;
+}
+
+li button:last-child:hover {
+  background-color: #cc1f1a;
+}
+
+.low-qty {
+  color: red;
+  font-weight: bold;
+}
+
+.export-btn {
+  width: 100%;
+  margin-top: 1rem;
+  background-color: #38c172;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.export-btn:hover {
+  background-color: #1f9d55;
+  transition: background-color 0.2s;
+}
+
+@media (min-width: 600px) {
+  form {
+    flex-direction: row;
+  }
+
+  form input[type="text"], form input[type="number"] {
+    flex: 1;
+  }
+
+  form button {
+    flex: 0 0 auto;
+  }
+}

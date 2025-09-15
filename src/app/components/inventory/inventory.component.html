@@ -1,0 +1,18 @@
+<h1>Inventario</h1>
+
+<input type="text" placeholder="Cerca prodotto..." (input)="search($event.target.value)" />
+
+<form [formGroup]="form" (ngSubmit)="add()">
+  <input formControlName="name" placeholder="Nome prodotto" />
+  <input type="number" formControlName="qty" placeholder="Quantità" />
+  <button type="submit">Aggiungi</button>
+</form>
+
+<ul>
+  <li *ngFor="let p of filtered" [ngStyle]="{'color': p.qty <= 5 ? 'red' : 'black'}">
+    {{ p.name }} - {{ p.qty }}
+    <button (click)="decrement(p)">-</button>
+    <button (click)="increment(p)">+</button>
+    <button (click)="remove(p)">🗑️</button>
+  </li>
+</ul>
